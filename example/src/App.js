@@ -32,6 +32,11 @@ import {
   nord,
   monokai,
   githubDark,
+  oneDarkPro,
+  nightOwl,
+  synthwave84,
+  ayuMirage,
+  shadesOfPurple,
 } from 'mui-theme-presets';
 
 function App() {
@@ -44,6 +49,11 @@ function App() {
     nord,
     monokai,
     githubDark,
+    oneDarkPro,
+    nightOwl,
+    synthwave84,
+    ayuMirage,
+    shadesOfPurple,
   };
 
   const theme = useMemo(() => createTheme(themes[themeName]), [themeName]);

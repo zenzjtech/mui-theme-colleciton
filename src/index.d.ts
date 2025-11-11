@@ -6,6 +6,11 @@ export const solarizedLight: ThemeOptions;
 export const nord: ThemeOptions;
 export const monokai: ThemeOptions;
 export const githubDark: ThemeOptions;
+export const oneDarkPro: ThemeOptions;
+export const nightOwl: ThemeOptions;
+export const synthwave84: ThemeOptions;
+export const ayuMirage: ThemeOptions;
+export const shadesOfPurple: ThemeOptions;
 
 export const allThemes: {
   dracula: ThemeOptions;
@@ -14,4 +19,9 @@ export const allThemes: {
   nord: ThemeOptions;
   monokai: ThemeOptions;
   githubDark: ThemeOptions;
+  oneDarkPro: ThemeOptions;
+  nightOwl: ThemeOptions;
+  synthwave84: ThemeOptions;
+  ayuMirage: ThemeOptions;
+  shadesOfPurple: ThemeOptions;
 };
