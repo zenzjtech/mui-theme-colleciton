@@ -9,6 +9,11 @@ import { nightOwl } from './themes/night-owl';
 import { synthwave84 } from './themes/synthwave84';
 import { ayuMirage } from './themes/ayu-mirage';
 import { shadesOfPurple } from './themes/shades-of-purple';
+import { gruvbox } from './themes/gruvbox';
+import { catppuccinLatte } from './themes/catppuccin-latte';
+import { tokyoNightStorm } from './themes/tokyo-night-storm';
+import { materialOceanic } from './themes/material-oceanic';
+import { atomOneDark } from './themes/atom-one-dark';
 
 export {
   dracula,
@@ -22,6 +27,11 @@ export {
   synthwave84,
   ayuMirage,
   shadesOfPurple,
+  gruvbox,
+  catppuccinLatte,
+  tokyoNightStorm,
+  materialOceanic,
+  atomOneDark,
 };
 
 export const allThemes = {
@@ -36,4 +46,9 @@ export const allThemes = {
   synthwave84,
   ayuMirage,
   shadesOfPurple,
+  gruvbox,
+  catppuccinLatte,
+  tokyoNightStorm,
+  materialOceanic,
+  atomOneDark,
 };

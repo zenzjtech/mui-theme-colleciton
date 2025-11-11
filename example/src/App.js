@@ -54,6 +54,11 @@ function App() {
     synthwave84,
     ayuMirage,
     shadesOfPurple,
+    gruvbox,
+    catppuccinLatte,
+    tokyoNightStorm,
+    materialOceanic,
+    atomOneDark,
   };
 
   const theme = useMemo(() => createTheme(themes[themeName]), [themeName]);

@@ -11,6 +11,11 @@ export const nightOwl: ThemeOptions;
 export const synthwave84: ThemeOptions;
 export const ayuMirage: ThemeOptions;
 export const shadesOfPurple: ThemeOptions;
+export const gruvbox: ThemeOptions;
+export const catppuccinLatte: ThemeOptions;
+export const tokyoNightStorm: ThemeOptions;
+export const materialOceanic: ThemeOptions;
+export const atomOneDark: ThemeOptions;
 
 export const allThemes: {
   dracula: ThemeOptions;
@@ -24,4 +29,9 @@ export const allThemes: {
   synthwave84: ThemeOptions;
   ayuMirage: ThemeOptions;
   shadesOfPurple: ThemeOptions;
+  gruvbox: ThemeOptions;
+  catppuccinLatte: ThemeOptions;
+  tokyoNightStorm: ThemeOptions;
+  materialOceanic: ThemeOptions;
+  atomOneDark: ThemeOptions;
 };
