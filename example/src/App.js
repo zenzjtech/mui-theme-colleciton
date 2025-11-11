@@ -9,7 +9,22 @@ import {
   Typography,
   Stack,
   Alert,
+  AppBar,
+  Toolbar,
+  Chip,
+  Paper,
+  Grid,
+  Divider,
+  Container,
+  IconButton,
+  TextField,
+  Switch,
+  FormControlLabel,
 } from '@mui/material';
+import {
+  Brightness4 as Brightness4Icon,
+  Brightness7 as Brightness7Icon,
+} from '@mui/icons-material';
 import {
   dracula,
   solarizedDark,
@@ -36,82 +51,311 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <Box sx={{ p: 4, minHeight: '100vh', bgcolor: 'background.default' }}>
-        <Typography variant="h3" gutterBottom color="text.primary">
-          MUI Theme Presets Demo
-        </Typography>
-        
-        <Typography variant="body1" paragraph color="text.secondary">
-          Choose a theme to see how it looks:
-        </Typography>
+      
+      {/* App Bar */}
+      <AppBar position="sticky">
+        <Toolbar>
+          <Typography variant="h6" sx={{ flexGrow: 1 }}>
+            MUI Theme Presets Demo
+          </Typography>
+          <IconButton color="inherit">
+            {theme.palette.mode === 'dark' ? <Brightness7Icon /> : <Brightness4Icon />}
+          </IconButton>
+        </Toolbar>
+      </AppBar>
 
-        <Stack direction="row" spacing={1} flexWrap="wrap" sx={{ mb: 4 }}>
-          <Button
-            variant={themeName === 'dracula' ? 'contained' : 'outlined'}
-            onClick={() => setThemeName('dracula')}
-          >
-            Dracula
-          </Button>
-          <Button
-            variant={themeName === 'solarizedDark' ? 'contained' : 'outlined'}
-            onClick={() => setThemeName('solarizedDark')}
-          >
-            Solarized Dark
-          </Button>
-          <Button
-            variant={themeName === 'solarizedLight' ? 'contained' : 'outlined'}
-            onClick={() => setThemeName('solarizedLight')}
-          >
-            Solarized Light
-          </Button>
-          <Button
-            variant={themeName === 'nord' ? 'contained' : 'outlined'}
-            onClick={() => setThemeName('nord')}
-          >
-            Nord
-          </Button>
-          <Button
-            variant={themeName === 'monokai' ? 'contained' : 'outlined'}
-            onClick={() => setThemeName('monokai')}
-          >
-            Monokai
-          </Button>
-          <Button
-            variant={themeName === 'githubDark' ? 'contained' : 'outlined'}
-            onClick={() => setThemeName('githubDark')}
-          >
-            GitHub Dark
-          </Button>
-        </Stack>
+      <Container maxWidth="lg" sx={{ py: 4 }}>
+        {/* Theme Selector */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Choose a Theme
+          </Typography>
+          <Typography variant="body1" color="text.secondary" paragraph>
+            Select a theme to see detailed color palettes, typography, and component variations.
+          </Typography>
+          
+          <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+            {Object.keys(themes).map((name) => (
+              <Button
+                key={name}
+                variant={themeName === name ? 'contained' : 'outlined'}
+                onClick={() => setThemeName(name)}
+                sx={{ mb: 1 }}
+              >
+                {name.replace(/([A-Z])/g, ' $1').trim()}
+              </Button>
+            ))}
+          </Stack>
+        </Box>
 
-        <Card sx={{ mb: 2 }}>
-          <CardContent>
+        <Divider sx={{ my: 4 }} />
+
+        {/* Typography Showcase */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Typography Scale
+          </Typography>
+          <Paper sx={{ p: 3 }}>
+            <Typography variant="h1" gutterBottom>
+              Heading 1
+            </Typography>
+            <Typography variant="h2" gutterBottom>
+              Heading 2
+            </Typography>
+            <Typography variant="h3" gutterBottom>
+              Heading 3
+            </Typography>
+            <Typography variant="h4" gutterBottom>
+              Heading 4
+            </Typography>
             <Typography variant="h5" gutterBottom>
-              Card Component
+              Heading 5
             </Typography>
-            <Typography variant="body2" color="text.secondary">
-              This is an example card using the selected theme. Notice how the
-              colors adapt to match the theme preset.
+            <Typography variant="h6" gutterBottom>
+              Heading 6
             </Typography>
-          </CardContent>
-        </Card>
+            <Typography variant="subtitle1" gutterBottom>
+              Subtitle 1 - Regular weight subtitle text
+            </Typography>
+            <Typography variant="subtitle2" gutterBottom>
+              Subtitle 2 - Medium weight subtitle text
+            </Typography>
+            <Typography variant="body1" gutterBottom>
+              Body 1 - Regular body text for main content and paragraphs
+            </Typography>
+            <Typography variant="body2" gutterBottom>
+              Body 2 - Smaller body text for secondary content
+            </Typography>
+            <Typography variant="button" display="block" gutterBottom>
+              Button Text - Uppercase text for buttons
+            </Typography>
+            <Typography variant="caption" display="block" gutterBottom>
+              Caption - Small text for captions and hints
+            </Typography>
+            <Typography variant="overline" display="block">
+              Overline - Uppercase small text for labels
+            </Typography>
+          </Paper>
+        </Box>
 
-        <Alert severity="success" sx={{ mb: 2 }}>
-          Success Alert - Everything looks great!
-        </Alert>
+        <Divider sx={{ my: 4 }} />
 
-        <Alert severity="error" sx={{ mb: 2 }}>
-          Error Alert - Something went wrong!
-        </Alert>
+        {/* Color Palette */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Color Palette
+          </Typography>
+          <Grid container spacing={2}>
+            {['primary', 'secondary', 'error', 'warning', 'info', 'success'].map((color) => (
+              <Grid item xs={12} sm={6} md={4} key={color}>
+                <Card>
+                  <CardContent>
+                    <Typography variant="h6" gutterBottom textTransform="capitalize">
+                      {color}
+                    </Typography>
+                    <Stack spacing={1}>
+                      <Box
+                        sx={{
+                          bgcolor: `${color}.light`,
+                          p: 2,
+                          borderRadius: 1,
+                          color: `${color}.contrastText`,
+                        }}
+                      >
+                        Light
+                      </Box>
+                      <Box
+                        sx={{
+                          bgcolor: `${color}.main`,
+                          p: 2,
+                          borderRadius: 1,
+                          color: `${color}.contrastText`,
+                        }}
+                      >
+                        Main
+                      </Box>
+                      <Box
+                        sx={{
+                          bgcolor: `${color}.dark`,
+                          p: 2,
+                          borderRadius: 1,
+                          color: `${color}.contrastText`,
+                        }}
+                      >
+                        Dark
+                      </Box>
+                    </Stack>
+                  </CardContent>
+                </Card>
+              </Grid>
+            ))}
+          </Grid>
+        </Box>
 
-        <Alert severity="warning" sx={{ mb: 2 }}>
-          Warning Alert - Please be careful!
-        </Alert>
+        <Divider sx={{ my: 4 }} />
 
-        <Alert severity="info">
-          Info Alert - Just so you know!
-        </Alert>
-      </Box>
+        {/* Buttons & States */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Button Variants & States
+          </Typography>
+          <Paper sx={{ p: 3 }}>
+            <Stack spacing={2}>
+              <Box>
+                <Typography variant="subtitle2" gutterBottom>
+                  Contained Buttons
+                </Typography>
+                <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+                  <Button variant="contained">Default</Button>
+                  <Button variant="contained" color="primary">Primary</Button>
+                  <Button variant="contained" color="secondary">Secondary</Button>
+                  <Button variant="contained" color="error">Error</Button>
+                  <Button variant="contained" color="warning">Warning</Button>
+                  <Button variant="contained" color="info">Info</Button>
+                  <Button variant="contained" color="success">Success</Button>
+                  <Button variant="contained" disabled>Disabled</Button>
+                </Stack>
+              </Box>
+              
+              <Box>
+                <Typography variant="subtitle2" gutterBottom>
+                  Outlined Buttons
+                </Typography>
+                <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+                  <Button variant="outlined">Default</Button>
+                  <Button variant="outlined" color="primary">Primary</Button>
+                  <Button variant="outlined" color="secondary">Secondary</Button>
+                  <Button variant="outlined" color="error">Error</Button>
+                  <Button variant="outlined" disabled>Disabled</Button>
+                </Stack>
+              </Box>
+              
+              <Box>
+                <Typography variant="subtitle2" gutterBottom>
+                  Text Buttons
+                </Typography>
+                <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+                  <Button>Default</Button>
+                  <Button color="primary">Primary</Button>
+                  <Button color="secondary">Secondary</Button>
+                  <Button color="error">Error</Button>
+                  <Button disabled>Disabled</Button>
+                </Stack>
+              </Box>
+            </Stack>
+          </Paper>
+        </Box>
+
+        <Divider sx={{ my: 4 }} />
+
+        {/* Alerts */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Alert Components
+          </Typography>
+          <Stack spacing={2}>
+            <Alert severity="success">
+              <strong>Success!</strong> This is a success alert with refined colors.
+            </Alert>
+            <Alert severity="error">
+              <strong>Error!</strong> This is an error alert with refined colors.
+            </Alert>
+            <Alert severity="warning">
+              <strong>Warning!</strong> This is a warning alert with refined colors.
+            </Alert>
+            <Alert severity="info">
+              <strong>Info!</strong> This is an info alert with refined colors.
+            </Alert>
+          </Stack>
+        </Box>
+
+        <Divider sx={{ my: 4 }} />
+
+        {/* Form Elements */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Form Elements
+          </Typography>
+          <Paper sx={{ p: 3 }}>
+            <Stack spacing={3}>
+              <TextField
+                label="Text Field"
+                placeholder="Enter some text"
+                variant="outlined"
+                fullWidth
+              />
+              <TextField
+                label="Filled Text Field"
+                placeholder="Enter some text"
+                variant="filled"
+                fullWidth
+              />
+              <TextField
+                label="Standard Text Field"
+                placeholder="Enter some text"
+                variant="standard"
+                fullWidth
+              />
+              <Box>
+                <FormControlLabel
+                  control={<Switch defaultChecked />}
+                  label="Switch Component"
+                />
+              </Box>
+            </Stack>
+          </Paper>
+        </Box>
+
+        <Divider sx={{ my: 4 }} />
+
+        {/* Chips & Tags */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Chips & Tags
+          </Typography>
+          <Paper sx={{ p: 3 }}>
+            <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+              <Chip label="Default" />
+              <Chip label="Primary" color="primary" />
+              <Chip label="Secondary" color="secondary" />
+              <Chip label="Success" color="success" />
+              <Chip label="Error" color="error" />
+              <Chip label="Warning" color="warning" />
+              <Chip label="Info" color="info" />
+              <Chip label="Clickable" color="primary" onClick={() => {}} />
+              <Chip label="Deletable" color="secondary" onDelete={() => {}} />
+            </Stack>
+          </Paper>
+        </Box>
+
+        {/* Grey Scale */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Grey Scale Palette
+          </Typography>
+          <Paper sx={{ p: 3 }}>
+            <Grid container spacing={1}>
+              {[50, 100, 200, 300, 400, 500, 600, 700, 800, 900].map((shade) => (
+                <Grid item xs={6} sm={4} md={2.4} key={shade}>
+                  <Box
+                    sx={{
+                      bgcolor: `grey.${shade}`,
+                      p: 2,
+                      borderRadius: 1,
+                      color: shade > 500 ? 'grey.50' : 'grey.900',
+                      textAlign: 'center',
+                      border: 1,
+                      borderColor: 'divider',
+                    }}
+                  >
+                    {shade}
+                  </Box>
+                </Grid>
+              ))}
+            </Grid>
+          </Paper>
+        </Box>
+      </Container>
     </ThemeProvider>
   );
 }
