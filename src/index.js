@@ -1,16 +1,24 @@
-export { dracula } from './themes/dracula';
-export { solarizedDark } from './themes/solarized-dark';
-export { solarizedLight } from './themes/solarized-light';
-export { nord } from './themes/nord';
-export { monokai } from './themes/monokai';
-export { githubDark } from './themes/github-dark';
+import { dracula } from './themes/dracula';
+import { githubDark } from './themes/github-dark';
+import { monokai } from './themes/monokai';
+import { nord } from './themes/nord';
+import { solarizedDark } from './themes/solarized-dark';
+import { solarizedLight } from './themes/solarized-light';
 
-// Export all themes as a collection
+export {
+  dracula,
+  githubDark,
+  monokai,
+  nord,
+  solarizedDark,
+  solarizedLight,
+};
+
 export const allThemes = {
-  dracula: require('./themes/dracula').dracula,
-  solarizedDark: require('./themes/solarized-dark').solarizedDark,
-  solarizedLight: require('./themes/solarized-light').solarizedLight,
-  nord: require('./themes/nord').nord,
-  monokai: require('./themes/monokai').monokai,
-  githubDark: require('./themes/github-dark').githubDark,
+  dracula,
+  githubDark,
+  monokai,
+  nord,
+  solarizedDark,
+  solarizedLight,
 };
