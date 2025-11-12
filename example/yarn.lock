@@ -6716,8 +6716,10 @@ ms@2.1.3, ms@^2.1.1, ms@^2.1.3:
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
 
-"mui-theme-presets@file:..":
-  version "1.0.0"
+mui-theme-presets@1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/mui-theme-presets/-/mui-theme-presets-1.1.0.tgz#db2a50401cb437b3954884f3c256a23a1398fd84"
+  integrity sha512-WaujlVFhzKQ2wxGcOhV279HvrObcm/CDKQ5Pm58sepgySYwsu6wC2RDAG4uH30LSJ1txAMFO43rYSy3+pKwiWw==
 
 multicast-dns@^7.2.5:
   version "7.2.5"

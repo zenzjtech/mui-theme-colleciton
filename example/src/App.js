@@ -26,47 +26,18 @@ import {
   Brightness7 as Brightness7Icon,
 } from '@mui/icons-material';
 import {
-  dracula,
-  solarizedDark,
-  solarizedLight,
-  nord,
-  monokai,
-  githubDark,
-  oneDarkPro,
-  nightOwl,
-  synthwave84,
-  ayuMirage,
-  shadesOfPurple,
-  gruvbox,
-  catppuccinLatte,
-  tokyoNightStorm,
-  materialOceanic,
-  atomOneDark,
+  allThemes,
 } from 'mui-theme-presets';
 
 function App() {
   const [themeName, setThemeName] = useState('dracula');
 
-  const themes = {
-    dracula,
-    solarizedDark,
-    solarizedLight,
-    nord,
-    monokai,
-    githubDark,
-    oneDarkPro,
-    nightOwl,
-    synthwave84,
-    ayuMirage,
-    shadesOfPurple,
-    gruvbox,
-    catppuccinLatte,
-    tokyoNightStorm,
-    materialOceanic,
-    atomOneDark,
-  };
+  const themesById = Object.values(allThemes).reduce((acc, theme) => {
+    acc[theme.id] = theme;
+    return acc;
+  }, {});
 
-  const theme = useMemo(() => createTheme(themes[themeName].theme), [themeName]);
+  const theme = useMemo(() => createTheme(themesById[themeName].theme), [themeName]);
 
   return (
     <ThemeProvider theme={theme}>
@@ -95,17 +66,56 @@ function App() {
           </Typography>
           
           <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
-            {Object.keys(themes).map((name) => (
+            {Object.keys(themesById).map((id) => (
               <Button
-                key={name}
-                variant={themeName === name ? 'contained' : 'outlined'}
-                onClick={() => setThemeName(name)}
+                key={id}
+                variant={themeName === id ? 'contained' : 'outlined'}
+                onClick={() => setThemeName(id)}
                 sx={{ mb: 1 }}
               >
-                {name.replace(/([A-Z])/g, ' $1').trim()}
+                {themesById[id].name}
               </Button>
             ))}
           </Stack>
+        </Box>
+
+        <Divider sx={{ my: 4 }} />
+
+        {/* Selected Theme Info */}
+        <Box sx={{ mb: 4 }}>
+          <Typography variant="h4" gutterBottom>
+            Selected Theme: {themesById[themeName].name}
+          </Typography>
+          <Card>
+            <CardContent>
+              <Typography variant="body1" paragraph>
+                {themesById[themeName].description}
+              </Typography>
+              <Stack direction="row" spacing={1} sx={{ mb: 2 }}>
+                <Chip label={`Category: ${themesById[themeName].category}`} color="primary" />
+                {themesById[themeName].tags.map((tag) => (
+                  <Chip key={tag} label={tag} variant="outlined" size="small" />
+                ))}
+              </Stack>
+              <Typography variant="subtitle2" gutterBottom>
+                Reference URLs:
+              </Typography>
+              <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+                {themesById[themeName].referenceUrls.map((url, index) => (
+                  <Button
+                    key={index}
+                    variant="text"
+                    size="small"
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Reference {index + 1}
+                  </Button>
+                ))}
+              </Stack>
+            </CardContent>
+          </Card>
         </Box>
 
         <Divider sx={{ my: 4 }} />
