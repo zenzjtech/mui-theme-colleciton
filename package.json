@@ -29,6 +29,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/mui-theme-presets"
+    "url": "git+https://github.com/zenzjtech/mui-theme-presets.git"
   }
 }
