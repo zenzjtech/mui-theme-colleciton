@@ -181,6 +181,11 @@ loose-envify@^1.4.0:
   dependencies:
     js-tokens "^3.0.0 || ^4.0.0"
 
+mui-theme-presets@^1.3.0:
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/mui-theme-presets/-/mui-theme-presets-1.3.0.tgz#acfef93b8157cda34614fa1d32168939262a74fe"
+  integrity sha512-HJIZ8vqMCoJZs0L1p/ugMciidPoO1IW09lLqz3c9S0jJvO4qNDIXvrFOcM+SW2p8Npp7JTeEgMj3rLVCWtqjnA==
+
 object-assign@^4.1.1:
   version "4.1.1"
   resolved "https://registry.yarnpkg.com/object-assign/-/object-assign-4.1.1.tgz#2109adc7965887cfc05cbbd442cac8bfbb360863"
