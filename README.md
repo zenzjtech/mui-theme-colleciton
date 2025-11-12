@@ -1,5 +1,9 @@
 # MUI Theme Collection
 
+[![Demo](https://img.shields.io/badge/Demo-View%20Live-green)](https://zen-craft.web.app/mui-theme-collection)  
+[![npm version](https://img.shields.io/npm/v/mui-theme-collection.svg)](https://www.npmjs.com/package/mui-theme-collection)   
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A collection of popular color scheme presets for Material-UI (MUI) including Dracula, Solarized, Nord, Monokai, and GitHub Dark. Seamlessly integrate beautiful, battle-tested themes into your React applications.
 
 ## 🎨 Available Themes
