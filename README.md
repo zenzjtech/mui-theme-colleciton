@@ -225,10 +225,10 @@ function App() {
 
 ## 🔩 Theme Data Structure
 
-Each theme object is a `WindsurfTheme` and contains metadata along with the MUI `ThemeOptions`.
+Each theme object is a `MuiThemePreset` and contains metadata along with the MUI `ThemeOptions`.
 
 ```typescript
-interface WindsurfTheme {
+interface MuiThemePreset {
   name: string;
   id: string;
   description: string;
@@ -247,10 +247,10 @@ To create a theme, you must now access the `theme` property of the theme object.
 
 ```typescript
 import { createTheme, ThemeOptions } from '@mui/material/styles';
-import { dracula, WindsurfTheme } from 'mui-theme-presets';
+import { dracula, MuiThemePreset } from 'mui-theme-presets';
 
-// The entire object is a WindsurfTheme
-const draculaPreset: WindsurfTheme = dracula;
+// The entire object is a MuiThemePreset
+const draculaPreset: MuiThemePreset = dracula;
 
 // Access metadata
 console.log(draculaPreset.name); // "Dracula"
