@@ -37,6 +37,11 @@ import {
   synthwave84,
   ayuMirage,
   shadesOfPurple,
+  gruvbox,
+  catppuccinLatte,
+  tokyoNightStorm,
+  materialOceanic,
+  atomOneDark,
 } from 'mui-theme-presets';
 
 function App() {
