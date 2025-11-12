@@ -1,4 +1,4 @@
-# Contributing to MUI Theme Presets
+# Contributing to MUI Theme Collection
 
 Thank you for your interest in contributing! Here's how you can help make this package better.
 

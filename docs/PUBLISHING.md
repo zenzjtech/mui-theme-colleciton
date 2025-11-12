@@ -9,7 +9,7 @@
 ## Before Publishing
 
 1. **Update package.json**:
-   - Change the package name if `mui-theme-presets` is taken
+   - Change the package name if `mui-theme-collection` is taken
    - Add your author information
    - Update the repository URL
 

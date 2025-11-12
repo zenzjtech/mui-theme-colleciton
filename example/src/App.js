@@ -27,7 +27,7 @@ import {
 } from '@mui/icons-material';
 import {
   allThemes,
-} from 'mui-theme-presets';
+} from 'mui-theme-collection';
 
 function App() {
   const [themeName, setThemeName] = useState('dracula');
@@ -47,7 +47,7 @@ function App() {
       <AppBar position="sticky">
         <Toolbar>
           <Typography variant="h6" sx={{ flexGrow: 1 }}>
-            MUI Theme Presets Demo
+            MUI Theme Collection Demo
           </Typography>
           <IconButton color="inherit" onClick={() => setThemeName(theme.palette.mode === 'dark' ? 'solarizedLight' : 'dracula')}>
             {theme.palette.mode === 'dark' ? <Brightness7Icon /> : <Brightness4Icon />}

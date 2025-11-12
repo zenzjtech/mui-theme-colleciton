@@ -1,4 +1,4 @@
-# MUI Theme Presets
+# MUI Theme Collection
 
 A collection of popular color scheme presets for Material-UI (MUI) including Dracula, Solarized, Nord, Monokai, and GitHub Dark. Seamlessly integrate beautiful, battle-tested themes into your React applications.
 
@@ -54,13 +54,13 @@ A collection of popular color scheme presets for Material-UI (MUI) including Dra
 ## 📦 Installation
 
 ```bash
-npm install mui-theme-presets
+npm install mui-theme-collection
 ```
 
 or
 
 ```bash
-yarn add mui-theme-presets
+yarn add mui-theme-collection
 ```
 
 ## 🚀 Usage
@@ -71,7 +71,7 @@ yarn add mui-theme-presets
 import React from 'react';
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
-import { dracula } from 'mui-theme-presets';
+import { dracula } from 'mui-theme-collection';
 
 function App() {
   // Access the theme options from the .theme property
@@ -91,13 +91,13 @@ export default App;
 ### Import Specific Themes
 
 ```jsx
-import { dracula, solarizedDark, nord } from 'mui-theme-presets';
+import { dracula, solarizedDark, nord } from 'mui-theme-collection';
 ```
 
 ### Import All Themes
 
 ```jsx
-import { allThemes } from 'mui-theme-presets';
+import { allThemes } from 'mui-theme-collection';
 
 // Access themes by key and get the theme options from the .theme property
 const theme = createTheme(allThemes.dracula.theme);
@@ -109,7 +109,7 @@ const theme = createTheme(allThemes.dracula.theme);
 import React, { useState, useMemo } from 'react';
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 import { CssBaseline, Button, Box } from '@mui/material';
-import { dracula, solarizedDark, nord, monokai } from 'mui-theme-presets';
+import { dracula, solarizedDark, nord, monokai } from 'mui-theme-collection';
 
 function App() {
   const [currentTheme, setCurrentTheme] = useState('dracula');
@@ -172,7 +172,7 @@ You can extend any preset with your own customizations:
 
 ```jsx
 import { createTheme } from '@mui/material/styles';
-import { dracula } from 'mui-theme-presets';
+import { dracula } from 'mui-theme-collection';
 
 const customTheme = createTheme({
   // Spread the theme options from the .theme property
@@ -198,7 +198,7 @@ const customTheme = createTheme({
 ```jsx
 import React, { useState, useEffect, useMemo } from 'react';
 import { ThemeProvider, createTheme } from '@mui/material/styles';
-import { allThemes } from 'mui-theme-presets';
+import { allThemes } from 'mui-theme-collection';
 
 function App() {
   const [themeName, setThemeName] = useState(
@@ -247,7 +247,7 @@ To create a theme, you must now access the `theme` property of the theme object.
 
 ```typescript
 import { createTheme, ThemeOptions } from '@mui/material/styles';
-import { dracula, MuiThemePreset } from 'mui-theme-presets';
+import { dracula, MuiThemePreset } from 'mui-theme-collection';
 
 // The entire object is a MuiThemePreset
 const draculaPreset: MuiThemePreset = dracula;

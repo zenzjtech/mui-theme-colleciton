@@ -1,6 +1,6 @@
-# MUI Theme Presets Example
+# MUI Theme Collection Example
 
-This is an example application demonstrating how to use the `mui-theme-presets` package.
+This is an example application demonstrating how to use the `mui-theme-collection` package.
 
 ## Running the Example
 
