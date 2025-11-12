@@ -235,6 +235,15 @@ const theme = createTheme(draculaPreset.theme);
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to submit a pull request with new themes or improvements.
+See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for details.
+
+## 📦 Publishing
+
+See [PUBLISHING.md](docs/PUBLISHING.md) for details.
+
+## 📚 Changelog
+
+See [CHANGELOG.md](docs/CHANGELOG.md) for details.
 
 ## 📄 License
 
@@ -242,8 +251,19 @@ MIT
 
 ## 🙏 Credits
 
-- [Dracula Theme](https://draculatheme.com/)
+- [Atom One Dark](https://github.com/atom/one-dark-syntax)
+- [Ayu](https://github.com/dempfi/ayu)
+- [Catppuccin](https://github.com/catppuccin/catppuccin)
+- [Dracula](https://draculatheme.com/)
+- [GitHub Dark](https://primer.style/primitives/colors)
+- [Gruvbox](https://github.com/morhetz/gruvbox)
+- [Material Oceanic](https://material-theme.com/)
+- [Monokai](https://www.monokai.pro/)
+- [Night Owl](https://github.com/sdras/night-owl-vscode-theme)
+- [Nord](https://www.nordtheme.com/)
+- [One Dark Pro](https://github.com/Binaryify/OneDark-Pro)
+- [Shades of Purple](https://github.com/ahmadawais/shades-of-purple-vscode)
 - [Solarized](https://ethanschoonover.com/solarized/)
-- [Nord Theme](https://www.nordtheme.com/)
-- [Monokai](https://monokai.pro/)
-- [GitHub](https://github.com/)
+- [Synthwave '84](https://github.com/robbowen/synthwave-vscode)
+- [Tokyo Night](https://github.com/enkia/tokyo-night-vscode-theme)
+- [Material](https://material.io/)
