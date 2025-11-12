@@ -24,6 +24,26 @@ import { tomorrowNight } from './themes/tomorrow-night';
 import { gotham } from './themes/gotham';
 import { afterglow } from './themes/afterglow';
 import { base16Ocean } from './themes/base16-ocean';
+import { materialLight } from './themes/material-light';
+import { darkula } from './themes/darkula';
+import { highContrastDark } from './themes/high-contrast-dark';
+import { highContrastLight } from './themes/high-contrast-light';
+import { quietLight } from './themes/quiet-light';
+import { monokaiDimmed } from './themes/monokai-dimmed';
+import { draculaSoft } from './themes/dracula-soft';
+import { nordPolarNight } from './themes/nord-polar-night';
+import { tokyoNightLight } from './themes/tokyo-night-light';
+import { catppuccinMocha } from './themes/catppuccin-mocha';
+import { catppuccinMacchiato } from './themes/catppuccin-macchiato';
+import { rosePine } from './themes/rose-pine';
+import { rosePineMoon } from './themes/rose-pine-moon';
+import { everforest } from './themes/everforest';
+import { gruvboxMaterial } from './themes/gruvbox-material';
+import { kanagawaDragon } from './themes/kanagawa-dragon';
+import { kanagawaWave } from './themes/kanagawa-wave';
+import { oceanicNext } from './themes/oceanic-next';
+import { pandaSyntax } from './themes/panda-syntax';
+import { ayuLight } from './themes/ayu-light';
 
 export {
   dracula,
@@ -52,6 +72,26 @@ export {
   gotham,
   afterglow,
   base16Ocean,
+  materialLight,
+  darkula,
+  highContrastDark,
+  highContrastLight,
+  quietLight,
+  monokaiDimmed,
+  draculaSoft,
+  nordPolarNight,
+  tokyoNightLight,
+  catppuccinMocha,
+  catppuccinMacchiato,
+  rosePine,
+  rosePineMoon,
+  everforest,
+  gruvboxMaterial,
+  kanagawaDragon,
+  kanagawaWave,
+  oceanicNext,
+  pandaSyntax,
+  ayuLight,
 };
 
 export const allThemes = {
@@ -81,4 +121,24 @@ export const allThemes = {
   gotham,
   afterglow,
   base16Ocean,
+  materialLight,
+  darkula,
+  highContrastDark,
+  highContrastLight,
+  quietLight,
+  monokaiDimmed,
+  draculaSoft,
+  nordPolarNight,
+  tokyoNightLight,
+  catppuccinMocha,
+  catppuccinMacchiato,
+  rosePine,
+  rosePineMoon,
+  everforest,
+  gruvboxMaterial,
+  kanagawaDragon,
+  kanagawaWave,
+  oceanicNext,
+  pandaSyntax,
+  ayuLight,
 };

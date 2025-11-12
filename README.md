@@ -4,32 +4,52 @@ A collection of popular color scheme presets for Material-UI (MUI) including Dra
 
 ## 🎨 Available Themes
 
+- **Afterglow**: A warm, retro-inspired dark theme with earthy tones.
 - **Atom One Dark**: A dark theme based on the Atom editor's One Dark syntax theme.
+- **Ayu Light**: The light variant of the Ayu theme with warm, earthy tones.
 - **Ayu Mirage**: A dark theme from the Ayu color scheme family.
+- **Base16 Ocean**: A refined dark theme from the Base16 collection with oceanic blue tones.
 - **Catppuccin Latte**: A light theme from the Catppuccin color scheme family.
+- **Catppuccin Macchiato**: A balanced dark variant of the Catppuccin theme with warm, comforting colors.
+- **Catppuccin Mocha**: The darkest and richest variant of the Catppuccin theme with deep, warm colors.
+- **Cobalt2**: A vibrant dark theme with striking blue and yellow accents.
+- **Darkula**: IntelliJ IDEA's classic dark theme with deep blues and careful contrast ratios.
 - **Dracula**: A dark theme with vibrant purple and pink accents.
+- **Dracula Soft**: A softer, more muted version of the classic Dracula theme with reduced contrast.
+- **Everforest**: A green-based warm theme inspired by lush forests and natural environments.
 - **GitHub Dark**: A theme that mimics the GitHub Dark color scheme.
 - **GitHub Light**: The light counterpart to GitHub Dark, providing a clean light interface.
+- **Gotham**: A sophisticated dark theme with teal and purple accents for optimal readability.
 - **Gruvbox**: A retro-inspired theme with a warm, cozy feel.
+- **Gruvbox Material**: An enhanced Gruvbox theme with material design influences and improved contrast.
+- **High Contrast Dark**: A high contrast dark theme designed for maximum accessibility and readability.
+- **High Contrast Light**: A high contrast light theme designed for maximum accessibility and readability.
+- **Kanagawa Dragon**: A sophisticated theme inspired by Japanese art, featuring dragon motifs and elegant color palettes.
+- **Kanagawa Wave**: Ocean wave inspired colors with flowing, aquatic aesthetics.
+- **Material Light**: Google's Material Design Light theme with clean surfaces and subtle shadows.
 - **Material Oceanic**: A dark theme inspired by the Material Design color palette.
 - **Monokai**: A classic high-contrast dark theme.
+- **Monokai Dimmed**: A softer, more subdued version of the classic Monokai theme with reduced contrast.
 - **Night Owl**: A dark theme for those who love to code at night.
 - **Nord**: A clean and elegant theme with a cool, arctic-inspired color palette.
+- **Nord Polar Night**: The darker, more intense variant of the Nord theme with deeper blues and stronger contrasts.
+- **Oceanic Next**: A beautiful ocean-inspired color scheme with deep blues and vibrant accents.
 - **One Dark Pro**: A popular dark theme for VS Code.
 - **One Light**: A clean and minimal light theme with soft, neutral colors.
 - **Palenight**: A dark Material Design theme with soothing blue-gray tones.
+- **Panda Syntax**: A colorful and vibrant theme with high contrast and playful colors.
+- **Quiet Light**: A subtle and calming light theme with gentle colors and excellent readability.
+- **Rose Pine**: A warm and cozy dark theme inspired by pine forests and roses.
+- **Rose Pine Moon**: A cooler, moonlit variant of Rose Pine with softer, more ethereal colors.
 - **Shades of Purple**: A professional theme with a vibrant, purple-based color palette.
 - **Solarized Dark**: A dark theme based on the popular Solarized color palette.
 - **Solarized Light**: A light theme based on the popular Solarized color palette.
 - **Synthwave '84**: A retro-futuristic theme inspired by the 80s.
+- **Tokyo Night Light**: A light variant of the Tokyo Night theme with soft city-inspired colors.
 - **Tokyo Night Storm**: A dark theme inspired by the city lights of Tokyo at night.
+- **Tomorrow Night**: A classic dark theme with balanced contrast and comfortable colors.
 - **VS Code Dark**: Microsoft's default dark theme for VS Code, featuring a clean and professional interface.
 - **VS Code Light**: The light counterpart to VS Code Dark, providing a clean light interface.
-- **Cobalt2**: A vibrant dark theme with striking blue and yellow accents.
-- **Tomorrow Night**: A classic dark theme with balanced contrast and comfortable colors.
-- **Gotham**: A sophisticated dark theme with teal and purple accents for optimal readability.
-- **Afterglow**: A warm, retro-inspired dark theme with earthy tones.
-- **Base16 Ocean**: A refined dark theme from the Base16 collection with oceanic blue tones.
 
 ## 📦 Installation
 
@@ -263,29 +283,37 @@ MIT
 
 ## 🙏 Credits
 
+- [Afterglow](https://github.com/YabataDesign/afterglow-itermcolors)
 - [Atom One Dark](https://github.com/atom/one-dark-syntax)
 - [Ayu](https://github.com/dempfi/ayu)
+- [Base16 Ocean](https://github.com/chriskempson/base16)
 - [Catppuccin](https://github.com/catppuccin/catppuccin)
+- [Cobalt2](https://github.com/wesbos/cobalt2)
+- [Darkula](https://www.jetbrains.com/idea/)
 - [Dracula](https://draculatheme.com/)
+- [Everforest](https://github.com/sainnhe/everforest)
 - [GitHub Dark](https://primer.style/primitives/colors)
 - [GitHub Light](https://primer.style/primitives/colors)
+- [Gotham](https://github.com/whatyouhide/gotham-contrib)
 - [Gruvbox](https://github.com/morhetz/gruvbox)
-- [Material Oceanic](https://material-theme.com/)
+- [Gruvbox Material](https://github.com/sainnhe/gruvbox-material)
+- [High Contrast Dark/Light](https://www.w3.org/TR/WCAG21/)
+- [Kanagawa](https://github.com/rebelot/kanagawa.nvim)
+- [Material](https://material.io/)
 - [Monokai](https://www.monokai.pro/)
 - [Night Owl](https://github.com/sdras/night-owl-vscode-theme)
 - [Nord](https://www.nordtheme.com/)
+- [Oceanic Next](https://github.com/voronianski/oceanic-next-color-scheme)
 - [One Dark Pro](https://github.com/Binaryify/OneDark-Pro)
 - [One Light](https://github.com/atom/one-light-syntax)
 - [Palenight](https://material-theme.com/)
+- [Panda Syntax](https://github.com/PandaTheme/Panda-syntax)
+- [Quiet Light](https://github.com/microsoft/vscode)
+- [Rose Pine](https://rosepinetheme.com/)
 - [Shades of Purple](https://github.com/ahmadawais/shades-of-purple-vscode)
 - [Solarized](https://ethanschoonover.com/solarized/)
 - [Synthwave '84](https://github.com/robbowen/synthwave-vscode)
 - [Tokyo Night](https://github.com/enkia/tokyo-night-vscode-theme)
+- [Tomorrow Night](https://github.com/chriskempson/tomorrow-theme)
 - [VS Code Dark](https://code.visualstudio.com/docs/getstarted/themes)
 - [VS Code Light](https://code.visualstudio.com/docs/getstarted/themes)
-- [Cobalt2](https://github.com/wesbos/cobalt2)
-- [Tomorrow Night](https://github.com/chriskempson/tomorrow-theme)
-- [Gotham](https://github.com/whatyouhide/gotham-contrib)
-- [Afterglow](https://github.com/YabataDesign/afterglow-itermcolors)
-- [Base16 Ocean](https://github.com/chriskempson/base16)
-- [Material](https://material.io/)
