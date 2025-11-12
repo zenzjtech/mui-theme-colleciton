@@ -66,7 +66,7 @@ function App() {
     atomOneDark,
   };
 
-  const theme = useMemo(() => createTheme(themes[themeName]), [themeName]);
+  const theme = useMemo(() => createTheme(themes[themeName].theme), [themeName]);
 
   return (
     <ThemeProvider theme={theme}>
@@ -78,7 +78,7 @@ function App() {
           <Typography variant="h6" sx={{ flexGrow: 1 }}>
             MUI Theme Presets Demo
           </Typography>
-          <IconButton color="inherit">
+          <IconButton color="inherit" onClick={() => setThemeName(theme.palette.mode === 'dark' ? 'solarizedLight' : 'dracula')}>
             {theme.palette.mode === 'dark' ? <Brightness7Icon /> : <Brightness4Icon />}
           </IconButton>
         </Toolbar>
