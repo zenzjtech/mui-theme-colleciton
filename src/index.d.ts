@@ -26,6 +26,16 @@ export const catppuccinLatte: WindsurfTheme;
 export const tokyoNightStorm: WindsurfTheme;
 export const materialOceanic: WindsurfTheme;
 export const atomOneDark: WindsurfTheme;
+export const vsCodeDark: WindsurfTheme;
+export const vsCodeLight: WindsurfTheme;
+export const oneLight: WindsurfTheme;
+export const githubLight: WindsurfTheme;
+export const palenight: WindsurfTheme;
+export const cobalt2: WindsurfTheme;
+export const tomorrowNight: WindsurfTheme;
+export const gotham: WindsurfTheme;
+export const afterglow: WindsurfTheme;
+export const base16Ocean: WindsurfTheme;
 
 export const allThemes: {
   dracula: WindsurfTheme;
@@ -44,4 +54,14 @@ export const allThemes: {
   tokyoNightStorm: WindsurfTheme;
   materialOceanic: WindsurfTheme;
   atomOneDark: WindsurfTheme;
+  vsCodeDark: WindsurfTheme;
+  vsCodeLight: WindsurfTheme;
+  oneLight: WindsurfTheme;
+  githubLight: WindsurfTheme;
+  palenight: WindsurfTheme;
+  cobalt2: WindsurfTheme;
+  tomorrowNight: WindsurfTheme;
+  gotham: WindsurfTheme;
+  afterglow: WindsurfTheme;
+  base16Ocean: WindsurfTheme;
 };

@@ -14,6 +14,16 @@ import { catppuccinLatte } from './themes/catppuccin-latte';
 import { tokyoNightStorm } from './themes/tokyo-night-storm';
 import { materialOceanic } from './themes/material-oceanic';
 import { atomOneDark } from './themes/atom-one-dark';
+import { vsCodeDark } from './themes/vs-code-dark';
+import { vsCodeLight } from './themes/vs-code-light';
+import { oneLight } from './themes/one-light';
+import { githubLight } from './themes/github-light';
+import { palenight } from './themes/palenight';
+import { cobalt2 } from './themes/cobalt2';
+import { tomorrowNight } from './themes/tomorrow-night';
+import { gotham } from './themes/gotham';
+import { afterglow } from './themes/afterglow';
+import { base16Ocean } from './themes/base16-ocean';
 
 export {
   dracula,
@@ -32,6 +42,16 @@ export {
   tokyoNightStorm,
   materialOceanic,
   atomOneDark,
+  vsCodeDark,
+  vsCodeLight,
+  oneLight,
+  githubLight,
+  palenight,
+  cobalt2,
+  tomorrowNight,
+  gotham,
+  afterglow,
+  base16Ocean,
 };
 
 export const allThemes = {
@@ -51,4 +71,14 @@ export const allThemes = {
   tokyoNightStorm,
   materialOceanic,
   atomOneDark,
+  vsCodeDark,
+  vsCodeLight,
+  oneLight,
+  githubLight,
+  palenight,
+  cobalt2,
+  tomorrowNight,
+  gotham,
+  afterglow,
+  base16Ocean,
 };
