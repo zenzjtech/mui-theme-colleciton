@@ -4,9 +4,11 @@
  */
 export const tokyoNightStorm = {
   name: 'Tokyo Night Storm',
+  id: 'tokyo-night-storm',
   description: 'A dark theme inspired by the city lights of Tokyo at night.',
-  referenceUrl: 'https://github.com/enkia/tokyo-night-vscode-theme',
-  tags: ['dark', 'tokyo-night', 'storm'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/enkia/tokyo-night-vscode-theme'],
+  tags: ['dark', 'tokyo-night', 'storm', 'blue', 'urban', 'night', 'city'],
   theme: {
   palette: {
     mode: 'dark',

@@ -4,9 +4,11 @@
  */
 export const synthwave84 = {
   name: 'Synthwave \'84',
+  id: 'synthwave84',
   description: 'A retro-futuristic theme inspired by the 80s.',
-  referenceUrl: 'https://github.com/robbowen/synthwave-vscode',
-  tags: ['dark', 'synthwave', '80s', 'retro'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/robbowen/synthwave-vscode'],
+  tags: ['dark', 'synthwave', '80s', 'retro', 'futuristic', 'neon', 'vibrant'],
   theme: {
   palette: {
     mode: 'dark',

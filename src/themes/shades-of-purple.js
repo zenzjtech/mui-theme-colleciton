@@ -4,9 +4,11 @@
  */
 export const shadesOfPurple = {
   name: 'Shades of Purple',
+  id: 'shades-of-purple',
   description: 'A professional theme with a vibrant, purple-based color palette.',
-  referenceUrl: 'https://github.com/ahmadawais/shades-of-purple-vscode',
-  tags: ['dark', 'shades-of-purple', 'purple'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/ahmadawais/shades-of-purple-vscode'],
+  tags: ['dark', 'shades-of-purple', 'purple', 'vibrant', 'professional', 'colorful'],
   theme: {
   palette: {
     mode: 'dark',

@@ -4,9 +4,11 @@
  */
 export const gruvbox = {
   name: 'Gruvbox',
+  id: 'gruvbox',
   description: 'A retro-inspired theme with a warm, cozy feel.',
-  referenceUrl: 'https://github.com/morhetz/gruvbox',
-  tags: ['dark', 'gruvbox', 'retro'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/morhetz/gruvbox'],
+  tags: ['dark', 'gruvbox', 'retro', 'warm', 'cozy', 'vintage'],
   theme: {
   palette: {
     mode: 'dark',

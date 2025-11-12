@@ -200,8 +200,10 @@ Each theme object is a `WindsurfTheme` and contains metadata along with the MUI 
 ```typescript
 interface WindsurfTheme {
   name: string;
+  id: string;
   description: string;
-  referenceUrl: string;
+  category: string;
+  referenceUrls: string[];
   tags: string[];
   theme: ThemeOptions; // The MUI ThemeOptions object
 }

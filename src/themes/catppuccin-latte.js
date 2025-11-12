@@ -4,9 +4,11 @@
  */
 export const catppuccinLatte = {
   name: 'Catppuccin Latte',
+  id: 'catppuccin-latte',
   description: 'A light theme from the Catppuccin color scheme family.',
-  referenceUrl: 'https://github.com/catppuccin/catppuccin',
-  tags: ['light', 'catppuccin', 'latte'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/catppuccin/catppuccin'],
+  tags: ['light', 'catppuccin', 'latte', 'warm', 'pastel', 'cozy'],
   theme: {
   palette: {
     mode: 'light',

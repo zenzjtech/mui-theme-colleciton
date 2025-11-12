@@ -8,9 +8,11 @@
  */
 export const solarizedDark = {
   name: 'Solarized Dark',
+  id: 'solarized-dark',
   description: 'A dark theme based on the popular Solarized color palette.',
-  referenceUrl: 'https://ethanschoonover.com/solarized/',
-  tags: ['dark', 'solarized'],
+  category: 'standard',
+  referenceUrls: ['https://ethanschoonover.com/solarized/'],
+  tags: ['dark', 'solarized', 'yellow', 'blue', 'balanced', 'readable'],
   theme: {
   palette: {
     mode: 'dark',

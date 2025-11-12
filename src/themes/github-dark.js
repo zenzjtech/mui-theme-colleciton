@@ -8,9 +8,11 @@
  */
 export const githubDark = {
   name: 'GitHub Dark',
+  id: 'github-dark',
   description: 'A theme that mimics the GitHub Dark color scheme.',
-  referenceUrl: 'https://github.com/primer/primitives/blob/main/src/colors/dark.json',
-  tags: ['dark', 'github'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/primer/primitives/blob/main/src/colors/dark.json'],
+  tags: ['dark', 'github', 'web', 'developer', 'code', 'repository'],
   theme: {
   palette: {
     mode: 'dark',

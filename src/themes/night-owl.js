@@ -4,9 +4,11 @@
  */
 export const nightOwl = {
   name: 'Night Owl',
+  id: 'night-owl',
   description: 'A dark theme for those who love to code at night.',
-  referenceUrl: 'https://github.com/sdras/night-owl-vscode-theme',
-  tags: ['dark', 'night-owl', 'accessible'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/sdras/night-owl-vscode-theme'],
+  tags: ['dark', 'night-owl', 'accessible', 'blue', 'coding', 'night'],
   theme: {
   palette: {
     mode: 'dark',

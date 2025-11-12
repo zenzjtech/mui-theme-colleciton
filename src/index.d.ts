@@ -2,8 +2,10 @@ import { ThemeOptions } from '@mui/material/styles';
 
 export interface WindsurfTheme {
   name: string;
+  id: string;
   description: string;
-  referenceUrl: string;
+  category: string;
+  referenceUrls: string[];
   tags: string[];
   theme: ThemeOptions;
 }

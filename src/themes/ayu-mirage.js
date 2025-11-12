@@ -4,9 +4,11 @@
  */
 export const ayuMirage = {
   name: 'Ayu Mirage',
+  id: 'ayu-mirage',
   description: 'A dark theme from the Ayu color scheme family.',
-  referenceUrl: 'https://github.com/dempfi/ayu',
-  tags: ['dark', 'ayu', 'mirage'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/dempfi/ayu'],
+  tags: ['dark', 'ayu', 'mirage', 'orange', 'warm', 'desert'],
   theme: {
   palette: {
     mode: 'dark',

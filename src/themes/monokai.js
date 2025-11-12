@@ -8,9 +8,11 @@
  */
 export const monokai = {
   name: 'Monokai',
+  id: 'monokai',
   description: 'A classic high-contrast dark theme.',
-  referenceUrl: 'https://www.monokai.pro/',
-  tags: ['dark', 'monokai', 'high-contrast'],
+  category: 'standard',
+  referenceUrls: ['https://www.monokai.pro/'],
+  tags: ['dark', 'monokai', 'high-contrast', 'classic', 'bold', 'vibrant'],
   theme: {
   palette: {
     mode: 'dark',

@@ -8,9 +8,11 @@
  */
 export const nord = {
   name: 'Nord',
+  id: 'nord',
   description: 'A clean and elegant theme with a cool, arctic-inspired color palette.',
-  referenceUrl: 'https://www.nordtheme.com/',
-  tags: ['dark', 'nord', 'arctic'],
+  category: 'standard',
+  referenceUrls: ['https://www.nordtheme.com/'],
+  tags: ['dark', 'nord', 'arctic', 'cool', 'minimalist', 'arctic-inspired', 'clean'],
   theme: {
   palette: {
     mode: 'dark',

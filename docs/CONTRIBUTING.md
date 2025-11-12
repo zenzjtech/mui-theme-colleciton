@@ -9,41 +9,49 @@ Thank you for your interest in contributing! Here's how you can help make this p
 
 ```javascript
 export const themeName = {
-  palette: {
-    mode: 'dark', // or 'light'
-    primary: {
-      main: '#hexcolor',
-      light: '#hexcolor',
-      dark: '#hexcolor',
+  name: 'Theme Name',
+  id: 'theme-name',
+  description: 'A brief description of the theme.',
+  category: 'standard',
+  referenceUrls: ['https://original-theme-source.com'],
+  tags: ['dark', 'colorful', 'modern'],
+  theme: {
+    palette: {
+      mode: 'dark', // or 'light'
+      primary: {
+        main: '#hexcolor',
+        light: '#hexcolor',
+        dark: '#hexcolor',
+      },
+      secondary: {
+        main: '#hexcolor',
+        light: '#hexcolor',
+        dark: '#hexcolor',
+      },
+      error: {
+        main: '#hexcolor',
+      },
+      warning: {
+        main: '#hexcolor',
+      },
+      info: {
+        main: '#hexcolor',
+      },
+      success: {
+        main: '#hexcolor',
+      },
+      background: {
+        default: '#hexcolor',
+        paper: '#hexcolor',
+      },
+      text: {
+        primary: '#hexcolor',
+        secondary: '#hexcolor',
+      },
     },
-    secondary: {
-      main: '#hexcolor',
-      light: '#hexcolor',
-      dark: '#hexcolor',
+    typography: {
+      fontFamily: '"Roboto", "Helvetica", "Arial", sans-serif',
     },
-    error: {
-      main: '#hexcolor',
-    },
-    warning: {
-      main: '#hexcolor',
-    },
-    info: {
-      main: '#hexcolor',
-    },
-    success: {
-      main: '#hexcolor',
-    },
-    background: {
-      default: '#hexcolor',
-      paper: '#hexcolor',
-    },
-    text: {
-      primary: '#hexcolor',
-      secondary: '#hexcolor',
-    },
-  },
-  typography: {
-    fontFamily: '"Roboto", "Helvetica", "Arial", sans-serif',
   },
 };
 ```

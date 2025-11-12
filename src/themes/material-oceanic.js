@@ -4,9 +4,11 @@
  */
 export const materialOceanic = {
   name: 'Material Oceanic',
+  id: 'material-oceanic',
   description: 'A dark theme inspired by the Material Design color palette.',
-  referenceUrl: 'https://material.io/design/color/the-color-system.html',
-  tags: ['dark', 'material', 'oceanic'],
+  category: 'standard',
+  referenceUrls: ['https://material.io/design/color/the-color-system.html'],
+  tags: ['dark', 'material', 'oceanic', 'blue', 'design', 'modern'],
   theme: {
   palette: {
     mode: 'dark',

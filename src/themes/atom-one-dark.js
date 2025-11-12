@@ -4,9 +4,11 @@
  */
 export const atomOneDark = {
   name: 'Atom One Dark',
+  id: 'atom-one-dark',
   description: 'A dark theme based on the Atom editor\'s One Dark syntax theme.',
-  referenceUrl: 'https://github.com/atom/one-dark-syntax',
-  tags: ['dark', 'atom', 'one dark'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/atom/one-dark-syntax'],
+  tags: ['dark', 'atom', 'one dark', 'blue', 'editor', 'syntax'],
   theme: {
   palette: {
     mode: 'dark',

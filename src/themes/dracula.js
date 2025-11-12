@@ -8,9 +8,11 @@
  */
 export const dracula = {
   name: 'Dracula',
+  id: 'dracula',
   description: 'Dracula is a color scheme for code editors and terminal emulators.',
-  referenceUrl: 'https://draculatheme.com/',
-  tags: ['dark', 'dracula', 'purple'],
+  category: 'standard',
+  referenceUrls: ['https://draculatheme.com/'],
+  tags: ['dark', 'dracula', 'purple', 'gothic', 'vampire', 'mystical'],
   theme: {
   palette: {
     mode: 'dark',

@@ -4,9 +4,11 @@
  */
 export const oneDarkPro = {
   name: 'One Dark Pro',
+  id: 'one-dark-pro',
   description: 'A popular dark theme for VS Code.',
-  referenceUrl: 'https://github.com/Binaryify/OneDark-Pro',
-  tags: ['dark', 'one-dark-pro', 'vscode'],
+  category: 'standard',
+  referenceUrls: ['https://github.com/Binaryify/OneDark-Pro'],
+  tags: ['dark', 'one-dark-pro', 'vscode', 'blue', 'professional', 'editor'],
   theme: {
   palette: {
     mode: 'dark',
