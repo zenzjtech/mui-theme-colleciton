@@ -1,6 +1,6 @@
 {
   "name": "mui-theme-presets",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Popular theme presets for Material-UI (MUI) including Dracula, Solarized, Nord, and more",
   "main": "src/index.js",
   "types": "src/index.d.ts",
