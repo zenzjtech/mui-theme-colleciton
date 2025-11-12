@@ -241,7 +241,7 @@ interface MuiThemePreset {
 
 ## 🎯 TypeScript Support
 
-This package includes TypeScript definitions out of the box. Each theme is typed as `WindsurfTheme`.
+This package includes TypeScript definitions out of the box. Each theme is typed as `MuiThemePreset`.
 
 To create a theme, you must now access the `theme` property of the theme object.
 
