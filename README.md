@@ -4,12 +4,22 @@ A collection of popular color scheme presets for Material-UI (MUI) including Dra
 
 ## 🎨 Available Themes
 
-- **Dracula** - A dark theme with vibrant purple and pink accents
-- **Solarized Dark** - Precision colors for machines and people
-- **Solarized Light** - Light variant of Solarized
-- **Nord** - An arctic, north-bluish color palette
-- **Monokai** - The classic code editor theme
-- **GitHub Dark** - GitHub's official dark mode
+- **Atom One Dark**: A dark theme based on the Atom editor's One Dark syntax theme.
+- **Ayu Mirage**: A dark theme from the Ayu color scheme family.
+- **Catppuccin Latte**: A light theme from the Catppuccin color scheme family.
+- **Dracula**: A dark theme with vibrant purple and pink accents.
+- **GitHub Dark**: A theme that mimics the GitHub Dark color scheme.
+- **Gruvbox**: A retro-inspired theme with a warm, cozy feel.
+- **Material Oceanic**: A dark theme inspired by the Material Design color palette.
+- **Monokai**: A classic high-contrast dark theme.
+- **Night Owl**: A dark theme for those who love to code at night.
+- **Nord**: A clean and elegant theme with a cool, arctic-inspired color palette.
+- **One Dark Pro**: A popular dark theme for VS Code.
+- **Shades of Purple**: A professional theme with a vibrant, purple-based color palette.
+- **Solarized Dark**: A dark theme based on the popular Solarized color palette.
+- **Solarized Light**: A light theme based on the popular Solarized color palette.
+- **Synthwave '84**: A retro-futuristic theme inspired by the 80s.
+- **Tokyo Night Storm**: A dark theme inspired by the city lights of Tokyo at night.
 
 ## 📦 Installation
 
@@ -34,7 +44,8 @@ import CssBaseline from '@mui/material/CssBaseline';
 import { dracula } from 'mui-theme-presets';
 
 function App() {
-  const theme = createTheme(dracula);
+  // Access the theme options from the .theme property
+  const theme = createTheme(dracula.theme);
 
   return (
     <ThemeProvider theme={theme}>
@@ -58,8 +69,8 @@ import { dracula, solarizedDark, nord } from 'mui-theme-presets';
 ```jsx
 import { allThemes } from 'mui-theme-presets';
 
-// Access themes by key
-const theme = createTheme(allThemes.dracula);
+// Access themes by key and get the theme options from the .theme property
+const theme = createTheme(allThemes.dracula.theme);
 ```
 
 ### Theme Switching Example
@@ -81,7 +92,8 @@ function App() {
   };
 
   const theme = useMemo(
-    () => createTheme(themes[currentTheme]),
+    // Get the theme options from the .theme property
+    () => createTheme(themes[currentTheme].theme),
     [currentTheme]
   );
 
@@ -133,9 +145,10 @@ import { createTheme } from '@mui/material/styles';
 import { dracula } from 'mui-theme-presets';
 
 const customTheme = createTheme({
-  ...dracula,
+  // Spread the theme options from the .theme property
+  ...dracula.theme,
   typography: {
-    ...dracula.typography,
+    ...dracula.theme.typography,
     fontFamily: '"Fira Code", monospace',
   },
   components: {
@@ -167,7 +180,8 @@ function App() {
   }, [themeName]);
 
   const theme = useMemo(
-    () => createTheme(allThemes[themeName]),
+    // Get the theme options from the .theme property
+    () => createTheme(allThemes[themeName].theme),
     [themeName]
   );
 
@@ -179,15 +193,38 @@ function App() {
 }
 ```
 
-## 🎯 TypeScript Support
+## 🔩 Theme Data Structure
 
-This package includes TypeScript definitions out of the box. All theme presets are typed as `ThemeOptions` from `@mui/material/styles`.
+Each theme object is a `WindsurfTheme` and contains metadata along with the MUI `ThemeOptions`.
 
 ```typescript
-import { ThemeOptions } from '@mui/material/styles';
-import { dracula } from 'mui-theme-presets';
+interface WindsurfTheme {
+  name: string;
+  description: string;
+  referenceUrl: string;
+  tags: string[];
+  theme: ThemeOptions; // The MUI ThemeOptions object
+}
+```
 
-const myTheme: ThemeOptions = dracula;
+## 🎯 TypeScript Support
+
+This package includes TypeScript definitions out of the box. Each theme is typed as `WindsurfTheme`.
+
+To create a theme, you must now access the `theme` property of the theme object.
+
+```typescript
+import { createTheme, ThemeOptions } from '@mui/material/styles';
+import { dracula, WindsurfTheme } from 'mui-theme-presets';
+
+// The entire object is a WindsurfTheme
+const draculaPreset: WindsurfTheme = dracula;
+
+// Access metadata
+console.log(draculaPreset.name); // "Dracula"
+
+// To create the MUI theme, use the .theme property
+const theme = createTheme(draculaPreset.theme);
 ```
 
 ## 📋 Requirements
