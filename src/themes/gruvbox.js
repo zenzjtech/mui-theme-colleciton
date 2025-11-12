@@ -3,6 +3,11 @@
  * Based on https://github.com/morhetz/gruvbox
  */
 export const gruvbox = {
+  name: 'Gruvbox',
+  description: 'A retro-inspired theme with a warm, cozy feel.',
+  referenceUrl: 'https://github.com/morhetz/gruvbox',
+  tags: ['dark', 'gruvbox', 'retro'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const gruvbox = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };

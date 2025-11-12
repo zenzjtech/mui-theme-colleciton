@@ -7,6 +7,11 @@
  * Based on https://ethanschoonover.com/solarized/
  */
 export const solarizedLight = {
+  name: 'Solarized Light',
+  description: 'A light theme based on the popular Solarized color palette.',
+  referenceUrl: 'https://ethanschoonover.com/solarized/',
+  tags: ['light', 'solarized'],
+  theme: {
   palette: {
     mode: 'light',
     primary: {
@@ -202,6 +207,7 @@ export const solarizedLight = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };

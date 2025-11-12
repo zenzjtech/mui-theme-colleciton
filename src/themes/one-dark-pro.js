@@ -3,6 +3,11 @@
  * Based on https://github.com/Binaryify/OneDark-Pro
  */
 export const oneDarkPro = {
+  name: 'One Dark Pro',
+  description: 'A popular dark theme for VS Code.',
+  referenceUrl: 'https://github.com/Binaryify/OneDark-Pro',
+  tags: ['dark', 'one-dark-pro', 'vscode'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const oneDarkPro = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };

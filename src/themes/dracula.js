@@ -7,6 +7,11 @@
  * Based on https://draculatheme.com/
  */
 export const dracula = {
+  name: 'Dracula',
+  description: 'Dracula is a color scheme for code editors and terminal emulators.',
+  referenceUrl: 'https://draculatheme.com/',
+  tags: ['dark', 'dracula', 'purple'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -202,6 +207,7 @@ export const dracula = {
           borderRadius: 8,
         },
       },
+    },
     },
   },
 };

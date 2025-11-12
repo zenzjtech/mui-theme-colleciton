@@ -7,6 +7,11 @@
  * Based on GitHub's dark mode
  */
 export const githubDark = {
+  name: 'GitHub Dark',
+  description: 'A theme that mimics the GitHub Dark color scheme.',
+  referenceUrl: 'https://github.com/primer/primitives/blob/main/src/colors/dark.json',
+  tags: ['dark', 'github'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -202,6 +207,7 @@ export const githubDark = {
           borderRadius: 6,
         },
       },
+    },
     },
   },
 };

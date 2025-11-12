@@ -3,6 +3,11 @@
  * Based on https://github.com/ahmadawais/shades-of-purple-vscode
  */
 export const shadesOfPurple = {
+  name: 'Shades of Purple',
+  description: 'A professional theme with a vibrant, purple-based color palette.',
+  referenceUrl: 'https://github.com/ahmadawais/shades-of-purple-vscode',
+  tags: ['dark', 'shades-of-purple', 'purple'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const shadesOfPurple = {
           borderRadius: 6,
         },
       },
+    },
     },
   },
 };

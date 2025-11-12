@@ -3,6 +3,11 @@
  * Based on https://github.com/robb0wen/synthwave-vscode
  */
 export const synthwave84 = {
+  name: 'Synthwave \'84',
+  description: 'A retro-futuristic theme inspired by the 80s.',
+  referenceUrl: 'https://github.com/robbowen/synthwave-vscode',
+  tags: ['dark', 'synthwave', '80s', 'retro'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const synthwave84 = {
           borderRadius: 8,
         },
       },
+    },
     },
   },
 };

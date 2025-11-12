@@ -3,6 +3,11 @@
  * Based on https://github.com/catppuccin/catppuccin
  */
 export const catppuccinLatte = {
+  name: 'Catppuccin Latte',
+  description: 'A light theme from the Catppuccin color scheme family.',
+  referenceUrl: 'https://github.com/catppuccin/catppuccin',
+  tags: ['light', 'catppuccin', 'latte'],
+  theme: {
   palette: {
     mode: 'light',
     primary: {
@@ -145,6 +150,7 @@ export const catppuccinLatte = {
           borderRadius: 6,
         },
       },
+    },
     },
   },
 };

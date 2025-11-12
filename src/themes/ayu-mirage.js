@@ -3,6 +3,11 @@
  * Based on https://github.com/ayu-theme/vscode-ayu
  */
 export const ayuMirage = {
+  name: 'Ayu Mirage',
+  description: 'A dark theme from the Ayu color scheme family.',
+  referenceUrl: 'https://github.com/dempfi/ayu',
+  tags: ['dark', 'ayu', 'mirage'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const ayuMirage = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };

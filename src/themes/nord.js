@@ -7,6 +7,11 @@
  * Based on https://www.nordtheme.com/
  */
 export const nord = {
+  name: 'Nord',
+  description: 'A clean and elegant theme with a cool, arctic-inspired color palette.',
+  referenceUrl: 'https://www.nordtheme.com/',
+  tags: ['dark', 'nord', 'arctic'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -202,6 +207,7 @@ export const nord = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };

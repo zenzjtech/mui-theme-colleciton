@@ -1,37 +1,45 @@
 import { ThemeOptions } from '@mui/material/styles';
 
-export const dracula: ThemeOptions;
-export const solarizedDark: ThemeOptions;
-export const solarizedLight: ThemeOptions;
-export const nord: ThemeOptions;
-export const monokai: ThemeOptions;
-export const githubDark: ThemeOptions;
-export const oneDarkPro: ThemeOptions;
-export const nightOwl: ThemeOptions;
-export const synthwave84: ThemeOptions;
-export const ayuMirage: ThemeOptions;
-export const shadesOfPurple: ThemeOptions;
-export const gruvbox: ThemeOptions;
-export const catppuccinLatte: ThemeOptions;
-export const tokyoNightStorm: ThemeOptions;
-export const materialOceanic: ThemeOptions;
-export const atomOneDark: ThemeOptions;
+export interface WindsurfTheme {
+  name: string;
+  description: string;
+  referenceUrl: string;
+  tags: string[];
+  theme: ThemeOptions;
+}
+
+export const dracula: WindsurfTheme;
+export const solarizedDark: WindsurfTheme;
+export const solarizedLight: WindsurfTheme;
+export const nord: WindsurfTheme;
+export const monokai: WindsurfTheme;
+export const githubDark: WindsurfTheme;
+export const oneDarkPro: WindsurfTheme;
+export const nightOwl: WindsurfTheme;
+export const synthwave84: WindsurfTheme;
+export const ayuMirage: WindsurfTheme;
+export const shadesOfPurple: WindsurfTheme;
+export const gruvbox: WindsurfTheme;
+export const catppuccinLatte: WindsurfTheme;
+export const tokyoNightStorm: WindsurfTheme;
+export const materialOceanic: WindsurfTheme;
+export const atomOneDark: WindsurfTheme;
 
 export const allThemes: {
-  dracula: ThemeOptions;
-  solarizedDark: ThemeOptions;
-  solarizedLight: ThemeOptions;
-  nord: ThemeOptions;
-  monokai: ThemeOptions;
-  githubDark: ThemeOptions;
-  oneDarkPro: ThemeOptions;
-  nightOwl: ThemeOptions;
-  synthwave84: ThemeOptions;
-  ayuMirage: ThemeOptions;
-  shadesOfPurple: ThemeOptions;
-  gruvbox: ThemeOptions;
-  catppuccinLatte: ThemeOptions;
-  tokyoNightStorm: ThemeOptions;
-  materialOceanic: ThemeOptions;
-  atomOneDark: ThemeOptions;
+  dracula: WindsurfTheme;
+  solarizedDark: WindsurfTheme;
+  solarizedLight: WindsurfTheme;
+  nord: WindsurfTheme;
+  monokai: WindsurfTheme;
+  githubDark: WindsurfTheme;
+  oneDarkPro: WindsurfTheme;
+  nightOwl: WindsurfTheme;
+  synthwave84: WindsurfTheme;
+  ayuMirage: WindsurfTheme;
+  shadesOfPurple: WindsurfTheme;
+  gruvbox: WindsurfTheme;
+  catppuccinLatte: WindsurfTheme;
+  tokyoNightStorm: WindsurfTheme;
+  materialOceanic: WindsurfTheme;
+  atomOneDark: WindsurfTheme;
 };

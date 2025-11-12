@@ -3,6 +3,11 @@
  * Based on https://github.com/akamud/vscode-theme-onedark
  */
 export const atomOneDark = {
+  name: 'Atom One Dark',
+  description: 'A dark theme based on the Atom editor\'s One Dark syntax theme.',
+  referenceUrl: 'https://github.com/atom/one-dark-syntax',
+  tags: ['dark', 'atom', 'one dark'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const atomOneDark = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };

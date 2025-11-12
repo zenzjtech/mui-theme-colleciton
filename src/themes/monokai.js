@@ -7,6 +7,11 @@
  * Based on the popular Monokai color scheme
  */
 export const monokai = {
+  name: 'Monokai',
+  description: 'A classic high-contrast dark theme.',
+  referenceUrl: 'https://www.monokai.pro/',
+  tags: ['dark', 'monokai', 'high-contrast'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -202,6 +207,7 @@ export const monokai = {
           borderRadius: 0,
         },
       },
+    },
     },
   },
 };

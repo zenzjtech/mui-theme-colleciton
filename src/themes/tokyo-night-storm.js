@@ -3,6 +3,11 @@
  * Based on https://github.com/tokyo-night/tokyo-night-vscode-theme
  */
 export const tokyoNightStorm = {
+  name: 'Tokyo Night Storm',
+  description: 'A dark theme inspired by the city lights of Tokyo at night.',
+  referenceUrl: 'https://github.com/enkia/tokyo-night-vscode-theme',
+  tags: ['dark', 'tokyo-night', 'storm'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const tokyoNightStorm = {
           borderRadius: 6,
         },
       },
+    },
     },
   },
 };

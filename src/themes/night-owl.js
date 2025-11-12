@@ -3,6 +3,11 @@
  * Based on https://github.com/sdras/night-owl-vscode-theme
  */
 export const nightOwl = {
+  name: 'Night Owl',
+  description: 'A dark theme for those who love to code at night.',
+  referenceUrl: 'https://github.com/sdras/night-owl-vscode-theme',
+  tags: ['dark', 'night-owl', 'accessible'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const nightOwl = {
           borderRadius: 6,
         },
       },
+    },
     },
   },
 };

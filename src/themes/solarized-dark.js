@@ -7,6 +7,11 @@
  * Based on https://ethanschoonover.com/solarized/
  */
 export const solarizedDark = {
+  name: 'Solarized Dark',
+  description: 'A dark theme based on the popular Solarized color palette.',
+  referenceUrl: 'https://ethanschoonover.com/solarized/',
+  tags: ['dark', 'solarized'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -202,6 +207,7 @@ export const solarizedDark = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };

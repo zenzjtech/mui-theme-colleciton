@@ -3,6 +3,11 @@
  * Based on https://material-theme.com/
  */
 export const materialOceanic = {
+  name: 'Material Oceanic',
+  description: 'A dark theme inspired by the Material Design color palette.',
+  referenceUrl: 'https://material.io/design/color/the-color-system.html',
+  tags: ['dark', 'material', 'oceanic'],
+  theme: {
   palette: {
     mode: 'dark',
     primary: {
@@ -145,6 +150,7 @@ export const materialOceanic = {
           borderRadius: 4,
         },
       },
+    },
     },
   },
 };
