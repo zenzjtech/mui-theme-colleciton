@@ -6719,8 +6719,10 @@ ms@2.1.3, ms@^2.1.1, ms@^2.1.3:
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
 
-"mui-theme-presets@file:..":
-  version "1.2.0"
+mui-theme-collection@1.0.1:
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/mui-theme-collection/-/mui-theme-collection-1.0.1.tgz#b005a6646bb60f92bb90cb7d7ad2a974694c597e"
+  integrity sha512-ZsYSenCAFT/P3x82A356nMN2koQduyO0NPDPIevTeMqVYWEctoMbY/Hbti+UeZ47VzUevQi8aeOkD2pGIYnuCQ==
 
 multicast-dns@^7.2.5:
   version "7.2.5"
@@ -6778,9 +6780,9 @@ no-case@^3.0.4:
     tslib "^2.0.3"
 
 node-forge@^1:
-  version "1.3.1"
-  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.3.1.tgz#be8da2af243b2417d5f646a770663a92b7e9ded3"
-  integrity sha512-dPEtOeMvF9VMcYV/1Wb8CPoVAXtp6MKMlcbAt4ddqmGqUJ6fQZFXkNZNkNlfevtNkGtaSoXf/vNNNSvgrdXwtA==
+  version "1.3.2"
+  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.3.2.tgz#d0d2659a26eef778bf84d73e7f55c08144ee7750"
+  integrity sha512-6xKiQ+cph9KImrRh0VsjH2d8/GXA4FIMlgU4B757iI1ApvcyA9VlouP0yZJha01V+huImO+kKMU7ih+2+E14fw==
 
 node-int64@^0.4.0:
   version "0.4.0"
